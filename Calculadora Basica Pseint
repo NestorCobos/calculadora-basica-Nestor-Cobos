@@ -1,0 +1,39 @@
+Algoritmo CalculadoraBasica
+   //Nestor Santiago Cobos Manrique-Grupo G2
+	//Definicion de la operacion Basica
+	Escribir "Hola,Bienvenido, que operacion Basica necesitas resolver?"
+	Escribir "1. Suma"
+	Escribir "2. Resta"
+	Escribir "3. Multiplicacion"
+	Escribir "4. Divison"
+	Escribir "selecciona la operación basica que necesitas"
+	Leer  Opcion 
+	
+	Escribir "Ingresa el primer Numero de tu operacion"
+	Leer Numero1;
+	Escribir  "Ingresa el segundo Numero de tu operacion"
+	Leer Numero2;
+	
+	//Proceso de selección
+	Segun Opcion hacer
+		1:
+			Resultado <- Numero1 + Numero2;
+			Escribir "Este seria el resultado de tu suma:" Resultado
+		2:
+			Resultado <- Numero1 - Numero2
+			Escribir  "Este seria el resultado de tu resta:" Resultado
+		3:
+			Resultado <- Numero1 * Numero2
+			Escribir  "Este seria el resultado de tu multiplicacion:" Resultado
+		4:
+			Si Numero2 = 0 Entonces
+				Escribir "Las diviciones por cero no se pueden realizar, remplaza el numero 0 porfavor"
+			SiNo
+				Resultado <- Numero1 / Numero2
+				Escribir   "Este seria el resultado de tu division:" Resultado
+					
+			Fin Si
+		De Otro Modo:
+			Escribir "corrige tu error, ya que gracias a tu herrror no e podido realizar tu calculo"
+	FinSegun
+FinAlgoritmo
